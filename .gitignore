@@ -1,0 +1,9 @@
+# Ignore sensitive and environment files
+wallets.json
+wallets_full.json
+recipient-addresses.txt
+temp-changes.js
+.env
+node_modules/
+.DS_Store
+*.log
